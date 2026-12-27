@@ -4,7 +4,7 @@ A three-page Power BI report built for the **ZoomCharts Inventory Optimization C
 
 > **Live report:** Coming soon...
 
-> **Author:** Candy | [LinkedIn](https://www.linkedin.com/in/your-profile)
+> **Author:** Candy | [LinkedIn](https://www.linkedin.com/in/candy-angeleye-dsouza-22617a405/)
 
 Page 1: Inventory & Cash
 
