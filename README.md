@@ -8,15 +8,15 @@ A three-page Power BI report built for the **ZoomCharts Inventory Optimization C
 
 Page 1: Inventory & Cash
 
-<img width="1683" height="935" alt="image" src="https://github.com/user-attachments/assets/e91b282e-09a2-4e7a-8973-40784322e53a" />
+<img width="1280" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/16165766-32ce-493d-90fe-00fd453832bf" />
 
 Page 2: Replenishment
 
-<img width="1674" height="934" alt="image" src="https://github.com/user-attachments/assets/719f9984-36aa-43eb-8b61-3a5abeb3e9ec" />
+<img width="1280" height="720" alt="Slide2" src="https://github.com/user-attachments/assets/ebf0da6c-0a79-4a76-8cf6-da7c4eefca77" />
 
 Page 3: Availability & Suppliers
 
-<img width="1676" height="933" alt="image" src="https://github.com/user-attachments/assets/24e489b9-2dbc-47af-8c27-13c87545ddaf" />
+<img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/1f268aa0-ee93-49f2-bdda-2749e2bef488" />
 
 ---
 
