@@ -2,7 +2,7 @@
 
 A three-page Power BI report built for the **ZoomCharts Inventory Optimization Challenge (December 2026)** and submitted on Christmas Eve. It answers the challenge question in one story: *we are not overstocked, we are short of the right stock, so where is the cash, what do we reorder first and which suppliers can keep up?*
 
-> **Live report:** Coming soon...
+> **Live report:** [Interactive Link](https://app.powerbi.com/view?r=eyJrIjoiOGI2MjE4NDQtMzg4Yy00NjYzLTkxZTEtODMzYTNhZjhjNzM0IiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9)
 
 > **Author:** Candy | [LinkedIn](https://www.linkedin.com/in/candy-angeleye-dsouza-22617a405/)
 
